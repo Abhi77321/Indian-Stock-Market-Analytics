@@ -44,27 +44,27 @@ The report contains **5 visible pages** (Home + 4 analysis pages) and **3 hidden
 ### 🏠 Home
 Landing page with navigation cards that take you to each analysis page.
 
-![Home](screenshots/HOME.jpg)
+![Home](Screenshots/HOME.jpg)
 
 ### 🌐 Market Overview
 Market breadth, industry returns and top gainers/losers for a selected industry and year.
 
-![Market Overview](screenshots/MARKET_OVERVIEW.jpg)
+![Market Overview](Screenshots/MARKET_OVERVIEW.jpg)
 
 ### 📊 Stock Performance
 Deep dive into a single stock — price trend, moving averages, volume, 52-week range and daily return statistics (example shown: **GAIL (India) Ltd., 2014**).
 
-![Stock Performance](screenshots/STOCK_PERFORMANCE.jpg)
+![Stock Performance](Screenshots/STOCK_PERFORMANCE.jpg)
 
 ### 🥧 Sector Analysis
 Industry-level return vs. risk, top performing stocks, a stock comparison table and a monthly return heatmap (example shown: **2004**).
 
-![Sector Analysis](screenshots/SECTOR_ANALYSIS.jpg)
+![Sector Analysis](Screenshots/SECTOR_ANALYSIS.jpg)
 
 ### ⚠️ Risk & Volatility
 Market volatility tracking, riskiest stocks, risk categories, return-vs-volatility and drawdown analysis (example shown: **2003**).
 
-![Risk and Volatility](screenshots/RISK_AND_VOLATILITY.jpg)
+![Risk and Volatility](Screenshots/RISK_AND_VOLATILITY.jpg)
 
 ---
 
